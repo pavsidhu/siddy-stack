@@ -5,7 +5,7 @@ description: Use when reviewing changes with a second model. Triggers on "review
 
 # Overview
 
-Review the changes with three reviewers running in parallel: ChatGPT Astra 6.2, Cursor Grok 4.7 and Claude Opus 5.5.
+Review the changes with three reviewers running in parallel: ChatGPT Sol 6.2, Cursor Grok 4.7 and Claude Opus 5.5.
 
 Use the T3 Code tools (`delegate_task`) to run all three reviewers as subagents at the same time.
 
@@ -25,7 +25,7 @@ When the reviewers agree, finish with a table of every issue raised:
 
 | | Issue | Decision | Raised by |
 |---|---|---|---|
-| ✅ | Issue that was fixed | What was changed | Astra 6.2, Opus 5.5 |
+| ✅ | Issue that was fixed | What was changed | Sol 6.2, Opus 5.5 |
 | ❌ | Issue that was dismissed | Why it was dismissed | Grok 4.7 |
 
 List every reviewer that raised the issue in the "Raised by" column.
