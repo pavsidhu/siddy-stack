@@ -6,5 +6,4 @@ description: Use when the user wants changes both reviewed and explained in one 
 In order:
 
 1. Run `siddy-review` skill.
-2. Run `siddy-pr-description` skill.
-3. Run `siddy-changes` skill.
+2. Run `siddy-changes` skill.
